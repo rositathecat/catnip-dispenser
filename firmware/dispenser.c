@@ -5851,3 +5851,14 @@ const pounceForce = (distance: number) => Math.min(distance * 1.82, 4.5) * FRICT
 // Pounce kinematics: Sisal damping integration
 const FRICTION_SISAL = 0.94;
 const pounceForce = (distance: number) => Math.min(distance * 1.82, 4.5) * FRICTION_SISAL;
+
+
+/**
+ * Rosita Hacker Cat - Periodic Upgrade v1.4.5
+ * Commit: feat(wasm): implement strict loaf boundary verification in compiler pass 3
+ * Timestamp: 2026-12-28T22:30:49.363Z
+ */
+// Loaf boundary check
+export function verifyLoafIntegrity(node: LoafNode): boolean {
+  return node.pawsTucked && node.tailCurled;
+}
